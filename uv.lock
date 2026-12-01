@@ -1,0 +1,23 @@
+version = 1
+revision = 5
+requires-python = ">=3.13"
+
+[[package]]
+name = "aoc-2026"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "fraocme" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "fraocme", specifier = ">=1.0.0b1" }]
+
+[[package]]
+name = "fraocme"
+version = "1.0.0b1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/0f/dd/d0d523c5e970691498d6a11097a5d5ecc765426de7613255a83008868754/fraocme-1.0.0b1.tar.gz", hash = "sha256:87ed4336c7e09dfc9098ed6f6e62b72b5fce32594148d9b1ba04cb416d13f684", size = 66344, upload-time = "2025-12-11T20:48:31.632Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/26/a8/a0acadb655e11bad7917acc32b4f4db509a300dcb639db8bae4f9663714f/fraocme-1.0.0b1-py3-none-any.whl", hash = "sha256:ed8d3d2f9afe0ae2ffe3dc6d763ec640566556bb9bacbdcfa425849e176d4bbf", size = 57568, upload-time = "2025-12-11T20:48:30.514Z" },
+]
