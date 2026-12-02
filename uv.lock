@@ -11,13 +11,13 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "fraocme", specifier = ">=1.0.0b1" }]
+requires-dist = [{ name = "fraocme", specifier = ">=1.0.0b2" }]
 
 [[package]]
 name = "fraocme"
-version = "1.0.0b1"
+version = "1.0.0b2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/0f/dd/d0d523c5e970691498d6a11097a5d5ecc765426de7613255a83008868754/fraocme-1.0.0b1.tar.gz", hash = "sha256:87ed4336c7e09dfc9098ed6f6e62b72b5fce32594148d9b1ba04cb416d13f684", size = 66344, upload-time = "2025-12-11T20:48:31.632Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2c/39/4c0dad7f2a3381bdbb47aeb02309e452bb0dc822e373997ec73f17da0ab1/fraocme-1.0.0b2.tar.gz", hash = "sha256:9a359672c02de4c83232915e36c67f6f4481b558204551302d5226cc2156f0f2", size = 85076, upload-time = "2026-12-02T14:23:27.848Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/26/a8/a0acadb655e11bad7917acc32b4f4db509a300dcb639db8bae4f9663714f/fraocme-1.0.0b1-py3-none-any.whl", hash = "sha256:ed8d3d2f9afe0ae2ffe3dc6d763ec640566556bb9bacbdcfa425849e176d4bbf", size = 57568, upload-time = "2025-12-11T20:48:30.514Z" },
+    { url = "https://files.pythonhosted.org/packages/b1/0b/8be55ce1cef8c0df78e273d31d703b7d951c83cc097d1360ea7eaa122372/fraocme-1.0.0b2-py3-none-any.whl", hash = "sha256:53ab9a867cfbfc3bee98394fb05b0bd6c18c7ae592bd9f7c337d4e861408621a", size = 68136, upload-time = "2026-12-02T14:23:26.771Z" },
 ]

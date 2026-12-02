@@ -2,9 +2,8 @@ from functools import reduce
 from operator import mul
 from typing import Literal
 
-import fraocme.common.parser as Parser
-import fraocme.common.utils as Utils
-from fraocme import Solver
+from fraocme import Solver, parse
+from fraocme.sequences import frequencies
 
 
 class Day1(Solver):
@@ -15,11 +14,11 @@ class Day1(Solver):
         self.__freqs = None
 
     def parse(self, raw: str):
-        return Parser.ints(raw)
+        return parse.ints(raw)
 
     def __sort_frequencies(self, data: list[int], reverse: bool):
         if not self.__freqs:
-            self.__freqs = Utils.frequencies(data)
+            self.__freqs = frequencies(data)
 
         return sorted(self.__freqs.items(), key=lambda x: x[1], reverse=reverse)
 
